@@ -17,6 +17,17 @@ if not st.session_state.auth:
     st.stop()
 st.markdown("""
 <style>
+/* Clear, readable answer text */
+[data-testid="stChatMessage"] p,
+[data-testid="stChatMessage"] li,
+[data-testid="stChatMessage"] span,
+[data-testid="stMarkdownContainer"] p,
+[data-testid="stMarkdownContainer"] li {
+    color: #111111 !important;
+    font-size: 17px !important;
+    line-height: 1.75 !important;
+    letter-spacing: 0.2px !important;
+}
 @keyframes shine {
     0%   { text-shadow: 0 0 5px #ffd700, 0 0 10px #ffd700; transform: scale(1); }
     50%  { text-shadow: 0 0 22px #ffd700, 0 0 45px #ff8c00; transform: scale(1.25); }
@@ -426,7 +437,4 @@ else:
                 f"<div class='source-box'>📌 <b>Source:</b> {source}</div>",
                 unsafe_allow_html=True,
             )
-
-        st.session_state.messages.append(
-            {"role": "assistant", "content": answer, "source": source}
-        )
+            st.caption("✨ DBIT Bot — here to help you anytime ✨")
