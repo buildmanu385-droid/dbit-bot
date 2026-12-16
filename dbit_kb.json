@@ -1,0 +1,199 @@
+[
+  {
+    "id": "about",
+    "question": "What is DBIT?",
+    "keywords": [
+      "about",
+      "dbit",
+      "college",
+      "institute",
+      "overview",
+      "established",
+      "history"
+    ],
+    "answer": "Don Bosco Institute of Technology (DBIT), Bengaluru, was established in 2001. It is an engineering and management institute spread across a 36-acre green campus. DBIT became autonomous in 2024 while remaining affiliated to Visvesvaraya Technological University (VTU). The institute focuses on quality, value-based education and holistic student development.",
+    "source": "DBIT Official Website – Home / About / FAQ"
+  },
+  {
+    "id": "programmes",
+    "question": "What courses are offered at DBIT?",
+    "keywords": [
+      "courses",
+      "programmes",
+      "programs",
+      "branches",
+      "streams",
+      "ug",
+      "pg",
+      "phd",
+      "cse",
+      "aiml",
+      "ise",
+      "ece",
+      "eee",
+      "mba",
+      "mechanical",
+      "civil"
+    ],
+    "answer": "DBIT offers undergraduate B.E. programmes in Computer Science and Engineering (CSE), CSE (Artificial Intelligence and Machine Learning), CSE (Artificial Intelligence and Data Science), CSE (Internet of Things and Cyber Security with Blockchain), Information Science and Engineering (ISE), Electronics and Communication Engineering (ECE), Electrical and Electronics Engineering (EEE), Civil Engineering (CE), and Mechanical Engineering (ME). Postgraduate programmes include MBA, and doctoral programmes are available in CS, IS, EEE, ECE, ME, MBA, Maths, Physics, and Chemistry.",
+    "source": "DBIT Official Website – Our Programmes / FAQ"
+  },
+  {
+    "id": "placements",
+    "question": "How are placements at DBIT?",
+    "keywords": [
+      "placement",
+      "placements",
+      "package",
+      "salary",
+      "recruiters",
+      "job",
+      "career",
+      "lpa",
+      "offers"
+    ],
+    "answer": "DBIT has a dedicated Training and Placement Cell. The highest package is 27 LPA, with over 500 campus recruiters and 100% placement assistance. The Placement Cell secured more than 650 offers across all streams in the academic year 2025–2026. Recruiters include companies such as TCS, Infosys, Bosch, KPMG, Daimler, Johnson Controls, and others.",
+    "source": "DBIT Official Website – Placements / FAQ"
+  },
+  {
+    "id": "autonomous",
+    "question": "Is DBIT autonomous or affiliated?",
+    "keywords": [
+      "autonomous",
+      "affiliation",
+      "affiliated",
+      "vtu",
+      "university",
+      "status"
+    ],
+    "answer": "DBIT was granted Autonomous Status in 2024. It remains affiliated to Visvesvaraya Technological University (VTU). Autonomous status gives the institute flexibility to design industry-relevant curricula and adopt modern teaching methods.",
+    "source": "DBIT Official Website – FAQ"
+  },
+  {
+    "id": "contact",
+    "question": "What is the contact number and email of DBIT?",
+    "keywords": [
+      "contact",
+      "phone",
+      "number",
+      "email",
+      "admissions",
+      "call",
+      "reach",
+      "office"
+    ],
+    "answer": "You can contact DBIT at +91-8880-716-716 or email admissions@dbit.co.in. The admission codes are CET: E102, COMED-K: E041, and PGCET: B163.",
+    "source": "DBIT Official Website – Header / Contact"
+  },
+  {
+    "id": "admission_documents",
+    "question": "What documents are required for admission?",
+    "keywords": [
+      "documents",
+      "admission",
+      "required",
+      "certificates",
+      "marks card",
+      "tc",
+      "migration",
+      "aadhar",
+      "photos"
+    ],
+    "answer": "Admission documents include: 10th standard marks card (original + 3 attested copies), 12th standard or equivalent marks card (original + 3 attested copies), transfer certificate (original + 3 attested copies), migration certificate where applicable, conduct certificate (original), medical certificate for blood group, 10 passport-size photographs with red background, caste cum income certificate for CET and Karnataka Management students, seven years study certificate for CET students, student bank account details if availing scholarships, and two photocopies of Aadhaar card.",
+    "source": "DBIT Official Website – Documents Required"
+  },
+  {
+    "id": "hostel",
+    "question": "Does DBIT have a hostel?",
+    "keywords": [
+      "hostel",
+      "accommodation",
+      "room",
+      "stay",
+      "warden",
+      "food",
+      "wifi"
+    ],
+    "answer": "Yes. DBIT has an on-campus hostel with spacious and secure rooms, 24/7 Wi-Fi connectivity, high-quality food, and hygienic practices. Students have described the hostel as a safe and supportive home away from home.",
+    "source": "DBIT Official Website – Hostel / Testimonials"
+  },
+  {
+    "id": "campus",
+    "question": "What facilities are available on the DBIT campus?",
+    "keywords": [
+      "campus",
+      "facilities",
+      "library",
+      "labs",
+      "wifi",
+      "sports",
+      "incubation",
+      "infrastructure",
+      "acre"
+    ],
+    "answer": "DBIT has a 36-acre green campus with well-equipped laboratories, a fully Wi-Fi-enabled campus, modern incubation centres, industry-supported skill development facilities, a 24/7 library, and extensive sports infrastructure.",
+    "source": "DBIT Official Website – FAQ / Campus"
+  },
+  {
+    "id": "why_dbit",
+    "question": "Why should I choose DBIT?",
+    "keywords": [
+      "why",
+      "choose",
+      "best",
+      "advantage",
+      "benefits",
+      "review",
+      "good"
+    ],
+    "answer": "DBIT is considered a strong choice because of its academic reputation, 36-acre green campus, experienced faculty, modern labs, Wi-Fi-enabled campus, incubation centres, industry collaborations, 24/7 library, sports facilities, autonomous status, and strong placement support with 100% placement assistance.",
+    "source": "DBIT Official Website – Why Choose DBIT / FAQ"
+  },
+  {
+    "id": "addon_courses",
+    "question": "Does DBIT offer add-on courses?",
+    "keywords": [
+      "add-on",
+      "addon",
+      "certification",
+      "training",
+      "plm",
+      "kuka",
+      "robotics",
+      "skill",
+      "course"
+    ],
+    "answer": "Yes. DBIT offers industry-aligned add-on programmes through its PLM Training Centre, collaborations with KUKA Robotics, and partnerships with Ab Stream Technologies. Multiple incubation centres also support innovation and entrepreneurship.",
+    "source": "DBIT Official Website – FAQ"
+  },
+  {
+    "id": "admission_codes",
+    "question": "What are the CET, COMED-K and PGCET codes for DBIT?",
+    "keywords": [
+      "cet",
+      "comedk",
+      "comed-k",
+      "pgcet",
+      "code",
+      "e102",
+      "e041",
+      "b163"
+    ],
+    "answer": "The DBIT admission codes are: CET – E102, COMED-K – E041, and PGCET – B163.",
+    "source": "DBIT Official Website – Header"
+  },
+  {
+    "id": "location",
+    "question": "Where is DBIT located?",
+    "keywords": [
+      "location",
+      "where",
+      "address",
+      "bengaluru",
+      "bangalore",
+      "campus"
+    ],
+    "answer": "Don Bosco Institute of Technology is located in Bengaluru, Karnataka. The official website describes a 36-acre lush green campus. For the exact address and directions, please check the Contact page on the official DBIT website or call +91-8880-716-716.",
+    "source": "DBIT Official Website – Home / Contact"
+  }
+]
