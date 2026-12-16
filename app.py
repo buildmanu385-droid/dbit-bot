@@ -79,7 +79,7 @@ st.set_page_config(
     initial_sidebar_state="collapsed",
 )
 
-KB_PATH = os.path.join(os.path.dirname(__file__), "data", "dbit_kb.json")
+KB_PATH = os.path.join(os.path.dirname(__file__), "dbit_kb.json")
 with open(KB_PATH, "r", encoding="utf-8") as f:
     KNOWLEDGE = json.load(f)
 
